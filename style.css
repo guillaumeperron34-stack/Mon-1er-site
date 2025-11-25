@@ -1,0 +1,290 @@
+@font-face {
+  font-family: "Lato";
+  src: url(./fonts/Lato/Lato-Regular.ttf);
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url(./fonts/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1e2a38;
+  color: #f5f5f5;
+  line-height: 1.7;
+  font-family: "Lato", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+}
+
+header {
+  background: whitesmoke;
+  color: #1e2a38;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+
+  align-items: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+header nav a {
+  text-decoration: none;
+  color: #1e2a38;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+header nav a:hover {
+  color: #f4c6d7;
+}
+
+#accueil {
+  padding: 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.accueil-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.accueil-container-left {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+.accueil-container-left h2 {
+  font-size: 2.5rem;
+}
+
+.accueil-container-left button {
+  background: #f4c6d7;
+  color: #1e2a38;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  transition: 0.3s ease;
+}
+
+.accueil-container-left button:hover {
+  background: #976c7c;
+}
+
+.accueil-container-right {
+  width: 50%;
+}
+
+.accueil-container-right img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+#massages {
+  padding: 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.massage-top {
+  margin: 40px 0;
+}
+
+.massage-top h2 {
+  font-size: 2.5rem;
+}
+
+.massage-bottom {
+  display: flex;
+  gap: 20px;
+}
+
+.massage-chinois img,
+.massage-pierres img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.massage-chinois,
+.massage-pierres {
+  padding: 40px;
+  background: #3c55704f;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.massage-chinois h3,
+.massage-pierres h3 {
+  font-size: 1.3rem;
+  margin: 10px 0;
+}
+
+.massage-chinois p,
+.massage-pierres p {
+  margin: 20px 0;
+}
+
+#tarifs {
+  padding: 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#tarifs h2 {
+  font-size: 1.8rem;
+  padding: 10px 0;
+}
+
+#tarifs p {
+  padding: 0 0 20px;
+}
+
+.tarifs-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.tarifs-massage-chinois,
+.tarifs-massage-pierres {
+  background: #3c55704f;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 220px;
+}
+
+.tarifs-massage-chinois h3,
+.tarifs-massage-pierres h3 {
+  margin: 20px;
+}
+
+#apropos {
+  padding: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#apropos h2 {
+  font-size: 1.8rem;
+  margin: 20px;
+}
+
+.apropos-container {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.apropos-container-text {
+  width: 50%;
+  text-align: left;
+}
+
+.apropos-container-img {
+  width: 50%;
+}
+
+.apropos-container-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+#contact {
+  padding: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+#contact h2 {
+  font-size: 1.8rem;
+  margin: 20px;
+  text-align: center;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.contact-address {
+  width: 50%;
+}
+
+.contact-address p {
+  padding: 10px;
+}
+
+.contact-hours p {
+  padding: 10px;
+}
+
+/* Media Query */
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .accueil-container {
+    flex-direction: column;
+  }
+
+  .accueil-container-right,
+  .accueil-container-left {
+    width: 100%;
+  }
+
+  .massage-bottom {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .massage-chinois,
+  .massage-pierres {
+    width: 100%;
+  }
+}
